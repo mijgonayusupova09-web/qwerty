@@ -1,16 +1,163 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+JOTAI:
+## Jotai State Management Examples
 
-Currently, two official plugins are available:
+This repository contains examples of atomic state management using Jotai. It covers primitive atoms, derived atoms, and asynchronous atoms for data fetching and side effects.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+### Features
 
-## React Compiler
+*   Atom-based state modeling
+*   Derived atoms for computed state
+*   Async atoms with async getters/setters
+*   Component-level granularity
+*   Clean and minimal React integration
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Tech Stack
 
-## Expanding the ESLint configuration
+*   Vite
+*   Jotai
+*   React-Router
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Project Structure
+
+src/
+├── atoms/
+│   └── todoAtom.js
+└── pages/
+
+### Scripts
+
+To install dependencies:
+
+npm install
+
+To start development:
+
+npm run dev
+
+saiddamir.js, [12.12.2025 17:05]
+MobX
+
+saiddamir.js, [12.12.2025 17:05]
+This guide offers a hands-on introduction to using MobX with React, illustrating key concepts like observable state, computed values, and actions that handle both instant and delayed operations.
+
+Key parts covered include:
+
+Observable State Models: We'll explore how to set up state models that MobX can observe for changes.
+
+Computed Derivations: Learn how to create computed values that automatically update when their dependencies change, keeping your app efficient.
+
+Synchronous and Asynchronous Actions: The guide covers creating actions for both standard, immediate tasks and more complex, delayed tasks.
+
+React Bindings with mobx-react-lite: See how to link MobX to your React components using `mobx-react-lite` for streamlined state management.
+
+Store and Component Examples: Practical examples show how to integrate MobX stores with your React components.
+
+Here's what you need to get started:
+
+React: A JavaScript library for building user interfaces.
+
+MobX: A state management library that makes it simple to connect your data with your React components.
+
+mobx-react-lite: Lightweight bindings that allow you to use MobX in your React components.
+
+Directory Structure:
+
+The project is structured as follows:
+
+`src/`: Contains the source code.
+
+`stores/`: Holds the MobX stores.
+
+`stores/asyncStore.js`: An example store to `show` MobX in action(Async todo).
+
+`stores/syncTodo.js`: An example store to `show` MobX in action(Sync todo).
+
+`pages/`: Where your React components live.
+
+Getting Started:
+
+To get the project up and running:
+
+Install dependencies:
+
+npm install
+
+Start the development server:
+
+npm run dev
+
+saiddamir.js, [12.12.2025 17:06]
+Redux-toolkit
+
+saiddamir.js, [12.12.2025 17:06]
+This repo shows how to manage state in React with Redux Toolkit, covering both simple reducers and async stuff using thunks.
+
+What's Inside:
+
+- A central global store using Redux Toolkit
+- Sync and Async todo both made by Using Redux-Toolkit
+- Simple reducers for updates that do what you expect
+- Async actions using createAsyncThunk
+- Typed hooks and a slice-based setup
+- Examples showing how to dispatch actions, select data, and integrate with components
+
+Tech Used:
+
+- React
+- React-Router
+- Redux Toolkit
+- React Redux
+- Ant Design
+
+Project Layout:
+
+    src/
+        store.js
+      features/
+        asyncSlice.js
+        counterSlice.js
+      pages/
+
+How to Run:
+Install dependencies:
+npm install
+Start the dev server:
+npm run dev
+
+saiddamir.js, [12.12.2025 17:07]
+ZUSTAND
+
+saiddamir.js, [12.12.2025 17:07]
+This project shows how to manage state using Zustand. It focuses on Zustand's simple design, direct changes, and how it handles async actions in the store.
+
+What's included:
+
+- Simple store creation with hooks
+- State updates that are both sync and async
+- A multi-slice setup for better organization
+- Selectors for better speed
+- Clear examples of how to use it in React
+
+Tech used
+
+- React
+- Zustand
+
+Project Structure
+
+- src/
+  - store/
+    - async.js
+    - sync.js
+  - pages/
+
+Commands
+
+To install:
+
+`npm install`
+
+To start the dev environment:
+
+`npm run dev`
